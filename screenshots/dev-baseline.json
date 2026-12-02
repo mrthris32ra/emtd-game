@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Endless Math Tower Defense",
+      "hasCanvas": true,
+      "bodyTextLen": 389,
+      "bodyTextHash": "56d8e1d1b213c3becc4dd538f0d74c044030da59c54141b17d0cd7c23ae4c50d",
+      "bodyTextPrefix": "BETA Endless Math Tower Defense Prime labels, messy algebra. Wav",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Endless Math Tower Defense",
+      "hasCanvas": true,
+      "bodyTextLen": 343,
+      "bodyTextHash": "758183def5322174fd81b1e149a53e2a01ded9a7bfbad85f435f120aa6ce9be5",
+      "bodyTextPrefix": "BETA Endless Math Tower Defense Best 0 Wave θ — f (λe) 18 (i)ˣ 9",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}

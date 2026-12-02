@@ -93,12 +93,7 @@ const PATH: Pt[] = [
 ];
 
 const CAPTIONS = [
-  "Math is good, physics is good, chemistry is… normal things.",
-  "Place numbers. Stop the symbols.",
-  "Keep studying. The field does not forgive leaks.",
-  "A grey flash means the symbol took a hit.",
-  "Prime labels, messy algebra.",
-  "Do the homework, or the path wins.",
+  "Why can't you just study more often?", "Keep studying math, there are no offenses.", "Any bored things? Just satisfy your brain with Endless Math Tower Defense", "Focus on yourself, don't try too hard.", "Built with Grok as a game engine.", "Inspired by Exponential Idle.", "You just want to seek some algebraic functions.", "We strongly respect math teachers with giving them support.", "Math is good, physics is good, chemistry is... normal things.", "It's all about math symbols! Including musical symbols.", "LOLOLOLOLOLOLOLOLOLOL", "Well that's spectacular!", "Do your math homework, or else you will be deported from the defense field!", "Who is Nikola Tesla anyways?", "Calculating Graph...", "A mathematized tower defense game where you have to place numbers as towers.", "Albert Einstein or Issac Newton?", "Library is for introverts!", "What in the math is going on here?!", "You're about to be serious.", "Reading math textbook sounds satisfying.", "Lo-Fi music can boost your mood while studying."
 ];
 
 type Hud = {
@@ -623,11 +618,11 @@ export function MathDefense() {
       <aside className="flex shrink-0 flex-col gap-2 bg-paper px-4 py-3 md:w-72 md:gap-4 md:px-5 md:py-8">
         <div className="flex items-end justify-between gap-3 md:block">
           <div>
-            <p className="font-serif text-xs tracking-[0.22em] text-muted uppercase">Beta</p>
+            <p className="font-serif text-xs tracking-[0.22em] text-muted uppercase"></p>
             <h1 className="mt-1 font-serif text-2xl leading-none font-bold md:text-3xl">
-              Endless Math
+              <img src="https://raw.githubusercontent.com/mrthris32ra/endless-math-tower-defense/refs/heads/main/game-logo.png" width="120px" height="65px"></img>
             </h1>
-            <p className="mt-1 font-serif text-base italic md:text-lg">Tower Defense</p>
+            <p className="mt-1 font-serif text-base italic md:text-lg"></p>
           </div>
           <p className="text-xs text-muted md:hidden">Best {hud.best}</p>
         </div>
